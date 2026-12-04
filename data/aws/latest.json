@@ -1,25 +1,25 @@
 {
   "provider": "aws",
-  "checked_at": "2026-12-02T13:08:53Z",
+  "checked_at": "2026-12-04T22:35:21Z",
   "status": "ok",
-  "ipv4_prefixes": 7979,
-  "ipv6_prefixes": 3535,
-  "ipv4_addresses": 102751437,
-  "added": 12,
+  "ipv4_prefixes": 8009,
+  "ipv6_prefixes": 3538,
+  "ipv4_addresses": 102763341,
+  "added": 33,
   "removed": 0,
-  "sha256": "91d96ff4cf581cfb",
+  "sha256": "6acc26ddda0c9eb3",
   "top_groups": [
     [
       "us-east-1",
-      1453
+      1456
     ],
     [
       "us-west-2",
-      811
+      815
     ],
     [
       "eu-central-1",
-      655
+      656
     ],
     [
       "us-west-1",
