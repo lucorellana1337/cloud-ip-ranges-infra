@@ -1,13 +1,13 @@
 {
   "provider": "github",
-  "checked_at": "2026-12-10T05:47:28Z",
+  "checked_at": "2026-12-11T07:39:35Z",
   "status": "ok",
-  "ipv4_prefixes": 6032,
+  "ipv4_prefixes": 6036,
   "ipv6_prefixes": 2734,
-  "ipv4_addresses": 28663266,
-  "added": 20,
+  "ipv4_addresses": 28663330,
+  "added": 4,
   "removed": 0,
-  "sha256": "7c50cd0530f7246e",
+  "sha256": "09d295d99abf44fb",
   "top_groups": [
     [
       "actions",
@@ -19,7 +19,7 @@
     ],
     [
       "web",
-      105
+      109
     ],
     [
       "packages",
