@@ -1,11 +1,11 @@
 {
   "provider": "gcp",
-  "checked_at": "2026-12-11T07:39:35Z",
+  "checked_at": "2026-12-12T07:45:32Z",
   "status": "ok",
   "ipv4_prefixes": 1068,
   "ipv6_prefixes": 95,
   "ipv4_addresses": 19402880,
-  "added": 10,
+  "added": 0,
   "removed": 0,
   "sha256": "6eb6f1275ab05726",
   "top_groups": [
