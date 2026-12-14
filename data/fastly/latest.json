@@ -1,6 +1,6 @@
 {
   "provider": "fastly",
-  "checked_at": "2026-12-13T05:59:28Z",
+  "checked_at": "2026-12-14T05:44:14Z",
   "status": "ok",
   "ipv4_prefixes": 21,
   "ipv6_prefixes": 3,
