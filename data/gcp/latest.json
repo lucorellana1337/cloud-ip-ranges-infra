@@ -1,17 +1,17 @@
 {
   "provider": "gcp",
-  "checked_at": "2026-12-15T12:04:12Z",
+  "checked_at": "2026-12-16T07:24:35Z",
   "status": "ok",
-  "ipv4_prefixes": 1068,
+  "ipv4_prefixes": 1074,
   "ipv6_prefixes": 95,
-  "ipv4_addresses": 19402880,
-  "added": 0,
+  "ipv4_addresses": 19415680,
+  "added": 6,
   "removed": 0,
-  "sha256": "6eb6f1275ab05726",
+  "sha256": "a933bc6451683cb3",
   "top_groups": [
     [
       "us-central1",
-      111
+      113
     ],
     [
       "us-west1",
