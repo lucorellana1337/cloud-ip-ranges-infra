@@ -1,7 +1,7 @@
 {
   "provider": "github",
-  "checked_at": "2026-12-15T12:04:12Z",
-  "status": "ok",
+  "checked_at": "2026-12-16T07:24:36Z",
+  "status": "error: HTTPError",
   "ipv4_prefixes": 6043,
   "ipv6_prefixes": 2734,
   "ipv4_addresses": 28663082,
