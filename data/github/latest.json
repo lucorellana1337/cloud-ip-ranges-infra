@@ -1,17 +1,17 @@
 {
   "provider": "github",
-  "checked_at": "2026-12-16T22:39:39Z",
-  "status": "error: HTTPError",
-  "ipv4_prefixes": 6043,
-  "ipv6_prefixes": 2734,
-  "ipv4_addresses": 28663082,
-  "added": 8,
-  "removed": 1,
-  "sha256": "061c9f3390ef5cd6",
+  "checked_at": "2026-12-17T19:47:10Z",
+  "status": "ok",
+  "ipv4_prefixes": 6206,
+  "ipv6_prefixes": 1691,
+  "ipv4_addresses": 29188058,
+  "added": 460,
+  "removed": 1340,
+  "sha256": "2444dcbaee6823c9",
   "top_groups": [
     [
       "actions",
-      8350
+      7475
     ],
     [
       "codespaces",
