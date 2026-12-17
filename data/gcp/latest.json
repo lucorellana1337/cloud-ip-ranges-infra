@@ -1,6 +1,6 @@
 {
   "provider": "gcp",
-  "checked_at": "2026-12-16T22:39:39Z",
+  "checked_at": "2026-12-17T19:47:10Z",
   "status": "ok",
   "ipv4_prefixes": 1074,
   "ipv6_prefixes": 95,
