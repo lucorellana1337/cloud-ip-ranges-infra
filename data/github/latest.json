@@ -1,11 +1,11 @@
 {
   "provider": "github",
-  "checked_at": "2026-12-19T19:09:19Z",
-  "status": "error: HTTPError",
+  "checked_at": "2026-12-20T19:23:36Z",
+  "status": "ok",
   "ipv4_prefixes": 6208,
   "ipv6_prefixes": 1691,
   "ipv4_addresses": 29188090,
-  "added": 2,
+  "added": 0,
   "removed": 0,
   "sha256": "593844571cc8f807",
   "top_groups": [
