@@ -1,11 +1,11 @@
 {
   "provider": "aws",
-  "checked_at": "2026-12-20T19:23:36Z",
+  "checked_at": "2026-12-21T22:39:45Z",
   "status": "ok",
   "ipv4_prefixes": 8072,
   "ipv6_prefixes": 3551,
   "ipv4_addresses": 102662547,
-  "added": 1,
+  "added": 0,
   "removed": 0,
   "sha256": "68f95a188e23d31a",
   "top_groups": [
