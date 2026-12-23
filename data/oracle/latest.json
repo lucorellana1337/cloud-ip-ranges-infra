@@ -1,13 +1,13 @@
 {
   "provider": "oracle",
-  "checked_at": "2026-12-22T20:53:02Z",
+  "checked_at": "2026-12-23T20:45:35Z",
   "status": "ok",
-  "ipv4_prefixes": 1121,
+  "ipv4_prefixes": 1180,
   "ipv6_prefixes": 0,
-  "ipv4_addresses": 4589578,
-  "added": 0,
-  "removed": 0,
-  "sha256": "56ef7f447215be40",
+  "ipv4_addresses": 4914634,
+  "added": 60,
+  "removed": 1,
+  "sha256": "ac92ff0039f3857a",
   "top_groups": [
     [
       "us-ashburn-1",
@@ -15,11 +15,11 @@
     ],
     [
       "eu-frankfurt-1",
-      62
+      63
     ],
     [
       "us-phoenix-1",
-      57
+      58
     ],
     [
       "uk-london-1",
